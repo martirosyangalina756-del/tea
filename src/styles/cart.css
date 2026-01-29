@@ -1,0 +1,146 @@
+.cart-header {
+  margin-bottom: 100px;
+}
+
+.cart-general {
+  display: grid;
+
+  grid-template-columns: 1fr 474px;
+  gap: 90px;
+  margin-bottom: 60px;
+}
+
+.cart-image {
+  img {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+
+.slider-items {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 3.875rem;
+}
+.slider-options {
+    display: grid;
+    grid-template:  154px / repeat(4, 1fr);
+    gap: 2.875rem;
+}
+
+.cart-general-image {
+    margin-bottom: 3.875rem;
+}
+
+
+#right-button {
+    rotate: 180deg;
+}
+
+.cart-content {
+  margin-bottom: 90px;
+}
+
+.cart-title {
+  font-family: var(--Cormorant);
+  text-transform: capitalize;
+  font-weight: 500;
+  font-size: clamp(2rem, 3.125vw, 3.875rem);
+  margin-bottom: 0.33em;
+}
+
+.cart-text {
+  font-size: 1.375rem;
+  line-height: 1.6;
+  margin-bottom: 1.364em;
+}
+
+.info-list {
+  line-height: 2.659;
+}
+
+.info-list-item {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 20px;
+}
+
+.separator {
+  border-bottom: 2px dotted var(--Green-100);
+}
+
+.cart-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 42px 35px;
+  margin-bottom: 5.375rem;
+}
+
+.cart-button {
+  font-family: var(--Cormorant);
+  font-weight: 600;
+  font-size: 2rem;
+  padding-block: 0.8125em;
+  grid-column: 1 / -1;
+  color: var(--White-Primary);
+  border-radius: var(--Corner-Radius);
+  background-color: var(--Green-300);
+
+  &:hover {
+    background-color: var(--Green-100);
+    color: var(--Green-300);
+  }
+}
+
+.cart-link {
+  font-family: var(--Cormorant);
+  font-weight: 500;
+  font-size: 1.125rem;
+  text-align: center;
+
+  border: 1px solid var(--Green-100);
+  border-radius: var(--Corner-Radius);
+  padding-block: 1.34em;
+
+  &:hover {
+    background-color: var(--Green-300);
+    color: var(--White-Primary);
+  }
+}
+.cart-more {
+    display: flex;
+    flex-direction: column;
+    gap: 1.875rem;
+}
+
+.cart-details {
+    border-bottom: 1px solid var(--Green-100);
+    padding-bottom: 0.75rem;
+}
+
+.details-title::marker,
+.details-title::-webkit-details-marker {
+  content: "";
+  display: none;
+}
+
+.details-title {
+    font-size: 2.1875rem;
+    font-family: var(--Cormorant);
+    font-weight: 300;
+    display: flex;
+    gap: 1rem;
+    cursor: pointer;
+    user-select: none;
+    span {
+        transition: 0.15s;
+    }
+}
+
+.cart-details[open] .details-title span {
+    rotate: 45deg;
+    translate: 20% 0;
+}

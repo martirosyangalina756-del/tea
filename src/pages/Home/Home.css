@@ -1,0 +1,26 @@
+.general-section {
+  padding-block: 86px clamp(150px, 13.282vw, 255px);
+  background: url(../images/generalBg.png) center / cover;
+  color: var(--White-Primary);
+}
+
+.general-section__content {
+  max-width: 39.375rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.content-action {
+  display: flex;
+  flex-direction: column;
+  gap: 41px;
+
+  p {
+    font-size: 1.5rem;
+  }
+
+  .more-link {
+    font-size: 1.125rem;
+  }
+}

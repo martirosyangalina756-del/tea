@@ -1,0 +1,347 @@
+[
+  {
+    "id": 1,
+    "label": "Milk Oolong",
+    "options": [
+      { "title": "Dominant note :", "option": "Milky" },
+      { "title": "Type(s) of tea :", "option": "Oolong Tea" },
+      { "title": "Main flavor :", "option": "Milk" },
+      { "title": "Complementary flavor(s) :", "option": ["Cream"] }
+    ],
+    "image": "/images/products/MilkOolong/Milk-Oolong.png",
+    "slides": [
+      "/images/products/MilkOolong/Milk-Oolong.png",
+      "/images/products/MilkOolong/Milk-Oolong-2.png",
+      "/images/products/MilkOolong/Milk-Oolong-3.png",
+      "/images/products/MilkOolong/Milk-Oolong-4.webp"
+    ],
+    "price": 25,
+    "remaing": 6,
+    "labelText": "A smooth oolong tea with soft creamy milk notes.",
+    "description": "Milk Oolong is known for its gentle sweetness and velvety texture.",
+    "delivery": "Delivery within 2-4 business days."
+  },
+
+  {
+    "id": 2,
+    "label": "Rose",
+    "options": [
+      { "title": "Dominant note :", "option": "Floral" },
+      { "title": "Type(s) of tea :", "option": "Herbal Tea" },
+      { "title": "Main flavor :", "option": "Rose" },
+      { "title": "Complementary flavor(s) :", "option": ["Petals"] }
+    ],
+    "image": "/images/products/Rose/Rose.png",
+    "slides": [
+      "/images/products/Rose/Rose.png",
+      "/images/products/Rose/Rose-2.png",
+      "/images/products/Rose/Rose-3.png",
+      "/images/products/Rose/Rose-4.png"
+    ],
+    "price": 15,
+    "remaing": 4,
+    "labelText": "A delicate floral infusion with romantic aroma.",
+    "description": "Rose tea calms the senses and delivers a soft floral taste.",
+    "delivery": "Delivery within 2-4 business days."
+  },
+
+  {
+    "id": 3,
+    "label": "Earl Grey",
+    "options": [
+      { "title": "Dominant note :", "option": "Citrus" },
+      { "title": "Type(s) of tea :", "option": "Black Tea" },
+      { "title": "Main flavor :", "option": "Bergamot" },
+      { "title": "Complementary flavor(s) :", "option": ["Citrus peel"] }
+    ],
+    "image": "/images/products/EarlGrey/Earl-Grey.png",
+    "slides": [
+      "/images/products/EarlGrey/Earl-Grey.png",
+      "/images/products/EarlGrey/Earl-Grey-2.webp",
+      "/images/products/EarlGrey/Earl-Grey-3.jpg",
+      "/images/products/EarlGrey/Earl-Grey-4.webp"
+    ],
+    "price": 10,
+    "remaing": 10,
+    "labelText": "Classic black tea infused with bergamot.",
+    "description": "A timeless tea with refreshing citrus aroma.",
+    "delivery": "Delivery within 2-4 business days."
+  },
+
+  {
+    "id": 4,
+    "label": "Karkade",
+    "options": [
+      { "title": "Dominant note :", "option": "Fruity & Sour" },
+      { "title": "Type(s) of tea :", "option": "Herbal Tea" },
+      { "title": "Main flavor :", "option": "Hibiscus" },
+      { "title": "Complementary flavor(s) :", "option": ["Berries"] }
+    ],
+    "image": "/images/products/Karkade/Karkade.png",
+    "slides": [
+      "/images/products/Karkade/Karkade.png",
+      "/images/products/Karkade/Karkade-2.png",
+      "/images/products/Karkade/Karkade-3.webp",
+      "/images/products/Karkade/Karkade-4.webp"
+    ],
+    "price": 20,
+    "remaing": 3,
+    "labelText": "A refreshing red infusion with tangy notes.",
+    "description": "Karkade is rich in antioxidants and perfect hot or cold.",
+    "delivery": "Delivery within 2-4 business days."
+  },
+
+  {
+    "id": 5,
+    "label": "Black Caramel",
+    "options": [
+      { "title": "Dominant note :", "option": "Gourmet" },
+      { "title": "Type(s) of tea :", "option": "Black Tea" },
+      { "title": "Main flavor :", "option": "Caramel" },
+      { "title": "Complementary flavor(s) :", "option": ["Chocolate"] }
+    ],
+    "image": "/images/cart-tea.png",
+    "slides": [
+      "/images/cart-tea.png",
+      "/images/slider/option1.png",
+      "/images/slider/option2.png",
+      "/images/slider/option3.png",
+      "/images/slider/option4.png"
+    ],
+    "price": 25,
+    "remaing": 3,
+    "labelText": "A rich black tea with sweet caramel notes.",
+    "description": "Velvety, sweet and indulgent gourmet tea.",
+    "delivery": "Delivery within 2-4 business days."
+  },
+
+  {
+    "id": 6,
+    "label": "Jasmine Green",
+    "options": [
+      { "title": "Dominant note :", "option": "Floral" },
+      { "title": "Type(s) of tea :", "option": "Green Tea" },
+      { "title": "Main flavor :", "option": "Jasmine" },
+      { "title": "Complementary flavor(s) :", "option": ["Green leaves"] }
+    ],
+    "image": "/images/products/JasmineGreen/Jasmine-Green.jpg",
+    "slides": [
+      "/images/products/JasmineGreen/Jasmine-Green.jpg",
+      "/images/products/JasmineGreen/Jasmine-Green-2.jpg",
+      "/images/products/JasmineGreen/Jasmine-Green-3.webp",
+      "/images/products/JasmineGreen/Jasmine-Green-4.webp"
+    ],
+    "price": 18,
+    "remaing": 12,
+    "labelText": "Green tea scented with jasmine blossoms.",
+    "description": "Light, fragrant and soothing green tea.",
+    "delivery": "Delivery within 2-4 business days."
+  },
+
+  {
+    "id": 7,
+    "label": "Mint Green",
+    "options": [
+      { "title": "Dominant note :", "option": "Fresh" },
+      { "title": "Type(s) of tea :", "option": "Green Tea" },
+      { "title": "Main flavor :", "option": "Mint" },
+      { "title": "Complementary flavor(s) :", "option": ["Herbs"] }
+    ],
+    "image": "/images/products/MintGreen/Mint-Green.webp",
+    "slides": [
+      "/images/products/MintGreen/Mint-Green.webp",
+      "/images/products/MintGreen/Mint-Green-2.webp",
+      "/images/products/MintGreen/Mint-Green-3.jpg",
+      "/images/products/MintGreen/Mint-Green-4.jpg"
+    ],
+    "price": 12,
+    "remaing": 15,
+    "labelText": "Refreshing green tea with cool mint.",
+    "description": "Perfect for digestion and refreshment.",
+    "delivery": "Delivery within 2-4 business days."
+  },
+
+  {
+    "id": 8,
+    "label": "Vanilla Black",
+    "options": [
+      { "title": "Dominant note :", "option": "Sweet" },
+      { "title": "Type(s) of tea :", "option": "Black Tea" },
+      { "title": "Main flavor :", "option": "Vanilla" },
+      { "title": "Complementary flavor(s) :", "option": ["Cream"] }
+    ],
+    "image": "/images/products/VanillaBlack/Vanilla-Black.webp",
+    "slides": [
+      "/images/products/VanillaBlack/Vanilla-Black.webp",
+      "/images/products/VanillaBlack/Vanilla-Black-2.webp",
+      "/images/products/VanillaBlack/Vanilla-Black-3.webp",
+      "/images/products/VanillaBlack/Vanilla-Black-4.webp"
+    ],
+    "price": 22,
+    "remaing": 8,
+    "labelText": "Smooth black tea with vanilla sweetness.",
+    "description": "Soft, warming and comforting flavor.",
+    "delivery": "Delivery within 2-4 business days."
+  },
+
+  {
+    "id": 9,
+    "label": "Peach Oolong",
+    "options": [
+      { "title": "Dominant note :", "option": "Fruity" },
+      { "title": "Type(s) of tea :", "option": "Oolong Tea" },
+      { "title": "Main flavor :", "option": "Peach" },
+      { "title": "Complementary flavor(s) :", "option": ["Flowers"] }
+    ],
+    "image": "/images/products/PeachOolong/Peach-Oolong.webp",
+    "slides": [
+      "/images/products/PeachOolong/Peach-Oolong.webp",
+      "/images/products/PeachOolong/Peach-Oolong-2.webp",
+      "/images/products/PeachOolong/Peach-Oolong-3.webp",
+      "/images/products/PeachOolong/Peach-Oolong-4.webp"
+    ],
+    "price": 24,
+    "remaing": 9,
+    "labelText": "Oolong tea with juicy peach aroma.",
+    "description": "A perfect balance of fruit and tea.",
+    "delivery": "Delivery within 2-4 business days."
+  },
+
+  {
+    "id": 10,
+    "label": "Lemon Black",
+    "options": [
+      { "title": "Dominant note :", "option": "Citrus" },
+      { "title": "Type(s) of tea :", "option": "Black Tea" },
+      { "title": "Main flavor :", "option": "Lemon" },
+      { "title": "Complementary flavor(s) :", "option": ["Zest"] }
+    ],
+    "image": "/images/products/LemonBlack/Lemon-Black.webp",
+    "slides": [
+      "/images/products/LemonBlack/Lemon-Black.webp",
+      "/images/products/LemonBlack/Lemon-Black-2.webp",
+      "/images/products/LemonBlack/Lemon-Black-3.webp",
+      "/images/products/LemonBlack/Lemon-Black-4.webp"
+    ],
+    "price": 14,
+    "remaing": 11,
+    "labelText": "Zesty lemon blended with black tea.",
+    "description": "Bright and energizing daily tea.",
+    "delivery": "Delivery within 2-4 business days."
+  },
+
+  {
+    "id": 11,
+    "label": "Berry Mix",
+    "options": [
+      { "title": "Dominant note :", "option": "Fruity" },
+      { "title": "Type(s) of tea :", "option": "Fruit Tea" },
+      { "title": "Main flavor :", "option": "Berries" },
+      { "title": "Complementary flavor(s) :", "option": ["Hibiscus"] }
+    ],
+    "image": "/images/products/BerryMix/Berry-mix.webp",
+    "slides": [
+      "/images/products/BerryMix/Berry-mix.webp",
+      "/images/products/BerryMix/Berry-mix-2.webp",
+      "/images/products/BerryMix/Berry-mix-3.jpg",
+      "/images/products/BerryMix/Berry-mix-4.jpg"
+    ],
+    "price": 19,
+    "remaing": 13,
+    "labelText": "Sweet and tangy berry infusion.",
+    "description": "Naturally caffeine-free fruit tea.",
+    "delivery": "Delivery within 2-4 business days."
+  },
+  {
+    "id": 12,
+    "label": "Chai Masala",
+    "options": [
+      { "title": "Dominant note :", "option": "Spicy" },
+      { "title": "Type(s) of tea :", "option": "Black Tea" },
+      { "title": "Main flavor :", "option": "Spices" },
+      { "title": "Complementary flavor(s) :", "option": ["Cinnamon", "Cardamom"] }
+    ],
+    "image": "/images/products/ChaiMasala/Chai-Masala.webp",
+    "slides": [
+      "/images/products/ChaiMasala/Chai-Masala.webp",
+      "/images/products/ChaiMasala/Chai-Masala-2.webp",
+      "/images/products/ChaiMasala/Chai-Masala-3.webp",
+      "/images/products/ChaiMasala/Chai-Masala-4.webp"
+    ],
+    "price": 23,
+    "remaing": 7,
+    "labelText": "Traditional spiced black tea.",
+    "description": "Bold, warming and aromatic chai blend.",
+    "delivery": "Delivery within 2-4 business days."
+  },
+  {
+    "id": 13,
+    "label": "White Peony",
+    "options": [
+      { "title": "Dominant note :", "option": "Soft Floral" },
+      { "title": "Type(s) of tea :", "option": "White Tea" },
+      { "title": "Main flavor :", "option": "Peony" },
+      { "title": "Complementary flavor(s) :", "option": ["Honey"] }
+    ],
+    "image": "/images/products/WhitePeony/White-Peony.webp",
+    "slides": [
+      "/images/products/WhitePeony/White-Peony.webp",
+      "/images/products/WhitePeony/White-Peony-2.webp",
+      "/images/products/WhitePeony/White-Peony-3.webp",
+      "/images/products/WhitePeony/White-Peony-4.webp"
+    ],
+    "price": 26,
+    "remaing": 5,
+    "labelText": "Delicate and lightly sweet white tea.",
+    "description": "Minimal processing preserves purity.",
+    "delivery": "Delivery within 2-4 business days."
+  },
+
+  {
+    "id": 14,
+    "label": "Coconut Black",
+    "options": [
+      { "title": "Dominant note :", "option": "Exotic" },
+      { "title": "Type(s) of tea :", "option": "Black Tea" },
+      { "title": "Main flavor :", "option": "Coconut" },
+      { "title": "Complementary flavor(s) :", "option": ["Cream"] }
+    ],
+    "image": "/images/products/CoconutBlack/Coconut-Black.webp",
+    "slides": [
+      "/images/products/CoconutBlack/Coconut-Black.webp",
+      "/images/products/CoconutBlack/Coconut-Black-2.webp",
+      "/images/products/CoconutBlack/Coconut-Black-3.webp",
+      "/images/products/CoconutBlack/Coconut-Black-4.webp"
+    ],
+    "price": 21,
+    "remaing": 10,
+    "labelText": "Black tea with tropical coconut notes.",
+    "description": "Smooth and exotic daily blend.",
+    "delivery": "Delivery within 2-4 business days."
+  },
+
+  {
+    "id": 15,
+    "label": "Apple Cinnamon",
+    "options": [
+      { "title": "Dominant note :", "option": "Sweet & Spicy" },
+      { "title": "Type(s) of tea :", "option": "Fruit Tea" },
+      { "title": "Main flavor :", "option": "Apple" },
+      { "title": "Complementary flavor(s) :", "option": ["Cinnamon"] }
+    ],
+    "image": "/images/products/AppleCinnamon/Apple-Cinnamon.webp",
+    "slides": [
+        "/images/products/AppleCinnamon/Apple-Cinnamon.webp",
+        "/images/products/AppleCinnamon/Apple-Cinnamon-2.webp",
+        "/images/products/AppleCinnamon/Apple-Cinnamon-3.jpg",
+        "/images/products/AppleCinnamon/Apple-Cinnamon-4.png"
+    ],
+    "price": 17,
+    "remaing": 9,
+    "labelText": "Comforting apple and cinnamon infusion.",
+    "description": "Perfect for cozy evenings.",
+    "delivery": "Delivery within 2-4 business days."
+  }
+
+  
+]

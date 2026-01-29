@@ -1,0 +1,324 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(1rem, 5.209vw, 6.25rem);
+}
+
+.section-container {
+  display: grid;
+  grid-template-columns: 1fr auto;
+}
+
+.section-content {
+  grid-column: 1 / -1;
+}
+
+.bestsellers-section__content {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: clamp(0.75rem, 1.5625vw, 1.875rem);
+  margin-top: 1.875rem;
+}
+
+.tea-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 13px;
+}
+
+.tea-item__image {
+  height: 390px;
+}
+
+.tea-item__image img {
+  width: 100%;
+  height: 100%;
+}
+
+.tea-item__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 13px;
+}
+
+.tea-item__title {
+  font-size: clamp(0.875rem, 1.146vw, 1.375rem);
+  font-weight: 500;
+}
+
+.tea-item__price {
+  font-weight: 300;
+  font-size: clamp(0.875rem, 1.146vw, 1.375rem);
+}
+
+.catalog-section {
+  .section-title {
+    margin-bottom: 2.5rem;
+  }
+}
+
+.catalog-section__container {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 3.25rem;
+}
+
+.catalog-nav-list {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: clamp(0.875rem, 1.67vw, 2rem);
+}
+
+.variant {
+  cursor: pointer;
+  font-size: 1.375rem;
+  font-weight: 300;
+
+  &:not(.active):hover {
+    opacity: 0.8;
+  }
+  &.active {
+    font-weight: 500;
+  }
+}
+
+.catalog-section__content {
+  display: grid;
+  grid-template-columns: 1fr 328px;
+  grid-template-rows: 453px;
+  gap: 1.875rem;
+}
+
+.catalog-big-image {
+  background-image: url(../images/Big-Green-Tea.png);
+  background-size: cover;
+  background-position: center;
+}
+
+.catalog-tea {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+  position: relative;
+}
+
+.catalog-tea__description {
+  font-size: 1.125rem;
+  text-transform: capitalize;
+  line-height: 1.46;
+  max-width: 15em;
+
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 3; /* number of lines to show */
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+
+  &:hover {
+    -webkit-line-clamp: inherit; /* number of lines to show */
+    line-clamp: inherit;
+    position: absolute;
+    backdrop-filter: blur(5px);
+  }
+}
+
+
+.catalog-tea .shop-button {
+  margin-top: auto;
+  height: 46px;
+}
+
+.catalog-tea__image img {
+  width: 100%;
+  height: 297px;
+}
+
+.season-section {
+  padding-block: 112px;
+  background: url(../images/season.png) center / cover fixed;
+}
+
+.season-section__title {
+  font-family: var(--Cormorant);
+  font-size: clamp(2rem, 2.865vw, 3.4375rem);
+  font-weight: 700;
+  color: var(--White-Primary);
+  max-width: 15.78em;
+  line-height: 1.55;
+  margin-bottom: 1.145em;
+}
+
+.season-section__text {
+  font-family: var(--Cormorant);
+  font-weight: 700;
+  font-size: 1.375rem;
+  color: var(--White-Primary);
+  max-width: 18.318em;
+  margin-bottom: 1.136em;
+}
+
+.more-info {
+  font-family: var(--Cormorant);
+  font-weight: 700;
+  font-size: 1.875rem;
+  width: clamp(200px, 16.823vw, 323px);
+  height: 74px;
+  display: grid;
+  place-items: center;
+  background-color: var(--White-Secondary);
+  border-radius: var(--Corner-Radius);
+
+  &:hover {
+    opacity: 0.9;
+  }
+}
+
+.interesting-section {
+  position: relative;
+}
+
+.interesting-section__image {
+  position: absolute;
+  height: 558px;
+  width: 50%;
+  left: 0;
+
+  img {
+    height: 100%;
+    width: 100%;
+  }
+}
+
+.interesting-section__content {
+  display: grid;
+  justify-content: end;
+  margin-top: 57px;
+  min-height: 558px;
+}
+
+.interesting-section__inner {
+  max-width: 478px;
+}
+
+.interesting-section__title {
+  font-size: 2.5rem;
+  margin-bottom: 1.25em;
+}
+
+.interesting-section__text {
+  font-size: 1.25rem;
+  line-height: 1.58;
+  margin-bottom: 2em;
+}
+
+.read-more {
+  font-weight: 300;
+  font-size: 1.125rem;
+  color: var(--Black-Secondary);
+  text-decoration: underline;
+
+  &:hover {
+    color: var(--Black-Primary);
+  }
+}
+
+.posts {
+  display: grid;
+  grid-template-rows: 348px 271px;
+  row-gap: 38px;
+  margin-block: 77px;
+}
+
+.posts__row {
+  display: grid;
+  gap: 30px;
+  grid-template-rows: 100%;
+}
+
+.row1 {
+  grid-template-columns: 1.3fr 1fr 1.3fr;
+}
+
+.row2 {
+  grid-template-columns: 1fr 1.3fr 1.3fr;
+}
+
+.post-image {
+  width: 100%;
+  height: 100%;
+}
+
+@media (width <= 1200px) {
+  .catalog-section__container {
+    grid-template-columns: 1fr;
+  }
+
+  .catalog-nav-list {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .variant {
+    font-size: clamp(1rem, 1.84vw, 1.375rem);
+  }
+  .interesting-section__content {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    min-height: auto;
+  }
+
+  .interesting-section__image {
+    width: 100%;
+    height: 100%;
+    position: static;
+  }
+}
+
+@media (width <= 768px) {
+  .bestsellers-section__content {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.875rem;
+  }
+
+  .catalog-section__content {
+    grid-template-columns: 1fr;
+  }
+
+  .catalog-big-image {
+    height: 300px;
+  }
+
+  .interesting-section__content {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+  }
+
+  .interesting-section__image {
+    height: 300px;
+  }
+}
+
+@media (width <= 430px) {
+  .general-section__content {
+    text-align: center;
+  }
+
+  .section-container {
+    grid-template-columns: 1fr;
+  }
+
+  .bestsellers-section__content {
+    grid-template-columns: repeat(1, 1fr);
+    margin-bottom: 1.875rem;
+  }
+
+  .catalog-nav-list {
+    flex-direction: column;
+    gap: 2rem;
+    align-items: center;
+  }
+}

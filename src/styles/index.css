@@ -1,0 +1,97 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  max-width: 2560px;
+  margin-inline: auto;
+  font-family: var(--Montserrat);
+  color: var(--Black-Primary);
+  background-color: var(--White-Primary);
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  line-height: 1;
+}
+
+[class*="__container"] {
+  max-width: 1400px;
+  margin-inline: auto;
+}
+
+
+
+.page-title {
+    font-family: var(--Cormorant);
+    font-weight: 500;
+    font-size: clamp(5rem, 6.25vw,7.5rem);
+    text-transform: uppercase;
+}
+
+.more-link {
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+
+    img {
+        width: clamp(30px,  4.375vw,84px);
+        transition: 0.25s ease;
+    }
+
+    &:hover img {
+        translate: 15px 0;
+        /* transform: scale(-1); */
+    }
+
+    &.shown img {
+      scale: -1 1
+    }
+
+}
+
+.section-title {
+  font-family: var(--Cormorant);
+  font-size: clamp(1.875rem, 3.125vw,3.75rem);
+  text-transform: uppercase;
+}
+
+.shop-button {
+  font-family: inherit;
+  font-size: clamp(0.875rem, 0.9375vw,1.125rem);
+  font-weight: 400;
+  text-transform: uppercase;
+  text-align: center;
+  color: var(--White-Primary);
+  padding: 0.67em 2.67em;
+  background-color: var(--Green-100);
+  border-radius: var(--Corner-Radius);
+
+  &:hover {
+    opacity: 0.9;
+  }
+}
+
+@media (width <= 1400px) {
+  [class*="__container"] {
+    max-width: 100%;
+    padding-inline: 5%;
+  }
+}
+
+
+@media (width <= 430px) {
+
+  .page-title {
+    font-size: 3rem;
+  }
+
+    .more-link {
+        order: 5;
+        justify-content: center;
+        gap: 1rem;
+    }
+    .section-title {
+      text-align: center;
+    }
+}

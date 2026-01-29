@@ -1,0 +1,142 @@
+.section-container {
+    grid-template-columns: auto auto auto;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.catalog-top {
+    height: 546px;
+    background: url(../images/catalog.png) center / cover;
+    margin-bottom: 60px;
+}
+
+
+.general-catalog-section__nav{
+}
+
+.general-catalog-section__nav-list {
+    display: flex;
+    gap: 30px;
+    max-width: clamp(172px, 40.521vw,778px);
+    overflow: hidden;
+}
+
+.general-catalog-section__nav-item {
+    /* flex: 1 1 auto; */
+    min-width: 172px;
+}
+
+
+.general-catalog-section__link{
+    display: inline-block;
+    padding-block: 6px;
+    text-align: center;
+    width: 100%;   
+    font-size: 1.25rem;
+    border-radius: var(--Corner-Radius);
+    border: 1px solid var(--Black-Primary);
+    opacity: 0.2;
+
+    &.active {
+        opacity: 1;
+    }
+}
+
+.general-catalog-section__content {
+    display: flex;
+    flex-direction: column;
+    margin-top: 55px;
+}
+
+.catalog-items {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+    margin-bottom: 80px;
+
+}
+
+.tea-item__image {
+    width: 100%;
+}
+
+.grid {
+    display: grid;
+    gap: 30px;
+    opacity: 0;
+    transition: 0.35s ease;
+    translate: 0 50px;
+
+    &.shown {
+        opacity: 1;
+        translate: 0;
+    }
+}
+
+.grid-2 {
+    grid-template-columns: repeat(2, 1fr);
+
+    .tea-item__image {
+        height: 512px;
+    }
+}
+.grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+       .tea-item__image {
+        height: 387px;
+    }
+}
+
+.catalog-more {
+    display: inline-block;
+    padding-block: 6px;
+    text-align: center;
+    width: 250px;   
+    font-size: 1.25rem;
+    border-radius: var(--Corner-Radius);
+    border: 1px solid var(--Black-Primary);
+    align-self: center;
+    margin-bottom: 120px;
+}
+
+@media (width <= 768px){
+    
+    
+    .grid-3 {
+        grid-template-columns: repeat(2, 1fr);
+        
+
+        .tea-item:nth-child(3) {
+            grid-column: 1 / -1;
+        }
+    }
+
+}
+
+@media (width <= 430px) {
+    .grid-template-columns {
+        grid-template-columns: auto;
+        justify-content: center;
+    }
+
+    .grid-3, .grid-2 {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title,
+    .general-catalog-section__nav
+    {
+        grid-column: 1 / -1;
+        justify-self: center;
+    }
+}
+
+@media (width <= 300px) {
+    .more-btn {
+        width: 100%;
+    }
+
+    .input {
+        width: 100%;
+    }
+}

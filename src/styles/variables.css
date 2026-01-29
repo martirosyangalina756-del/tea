@@ -1,0 +1,20 @@
+:root {
+    /* fonts */
+    --Montserrat: Montserrat, sans-serif;
+    --Cormorant: Cormorant, serif;
+
+    /* colors */
+
+    --Black-Primary: #000000;
+    --Black-Secondary: #1F1F1F;
+    --White-Primary: #FFFFFF;
+    --White-Secondary: #F2F2F2;
+
+    --Green-100: #A9A38F;
+    --Green-200: #788662;
+    --Green-300: #2A341E;
+
+    /* Corner */
+    --Corner-Radius: 15px;
+}
+
